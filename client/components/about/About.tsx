@@ -89,7 +89,6 @@ const About = () => {
                 padding: "24px 28px",
                 maxWidth: "240px",
                 boxShadow: "inset 0 1px 0 rgba(255,255,255,1), 0 12px 40px rgba(27,58,107,0.14)",
-                position: "absolute",
                 overflow: "hidden",
               }}
             >

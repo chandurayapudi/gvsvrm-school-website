@@ -105,7 +105,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#ffffff", marginBottom: "1.5rem", letterSpacing: "0.04em", textTransform: "uppercase", fontSize: "0.78rem" }}>
+            <h3 style={{ fontWeight: 700, color: "#ffffff", marginBottom: "1.5rem", letterSpacing: "0.04em", textTransform: "uppercase", fontSize: "0.78rem" }}>
               Quick Links
             </h3>
             <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
